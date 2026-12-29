@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neurodivergencias: cómo modifican realmente el día a día</title>
+  <style>
+    /* Estilos generales para que sea cómoda de leer */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2933;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Cabecera superior */
+    header {
+      background-color: #2b4c7e;
+      color: #ffffff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2rem;
+    }
+
+    header p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    /* Contenedor principal */
+    main {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    /* Tarjetas para cada sección */
+    section {
+      background-color: #ffffff;
+      padding: 25px 30px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    h2 {
+      color: #2b4c7e;
+      border-bottom: 2px solid #e1e8f0;
+      padding-bottom: 8px;
+      margin-top: 0;
+    }
+
+    /* Tarjetas individuales para Mitos vs Realidad */
+    .mito-card {
+      background-color: #f8fafc;
+      border-left: 4px solid #4a7ebb;
+      padding: 15px 20px;
+      margin-top: 15px;
+      border-radius: 4px;
+    }
+
+    .mito-titulo {
+      font-weight: bold;
+      color: #2b4c7e;
+      margin-bottom: 8px;
+    }
+
+    /* Representación visual de tu analogía de la rueda de color */
+    .rueda-contenedor {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .rueda-color {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: conic-gradient(
+        #e63946,
+        #f4a261,
+        #e9c46a,
+        #2a9d8f,
+        #457b9d,
+        #8338ec,
+        #e63946
+      );
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .rueda-pie {
+      font-size: 0.9rem;
+      color: #52606d;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    /* Pie de página */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #52606d;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Inicio y propósito -->
+  <header>
+    <h1>Neurodivergencias: cómo modifican realmente el día a día</h1>
+    <p>
+      Un espacio divulgativo para entender mejor cómo funciona un cerebro neurodivergente 
+      y las diferencias que crea en la forma de percibir el mundo y socializar.
+    </p>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>¿Por qué este proyecto?</h2>
+      <p>
+        Como persona neurodivergente (altas capacidades) y creciendo en una familia con 
+        distintas neurodivergencias (TDAH, autismo, TOC, etc.), me gustaría que más personas 
+        pudieran entender cómo funciona el cerebro de una persona neurodivergente y las 
+        diferencias que crean en el día a día.
+      </p>
+    </section>
+
+    <!-- 2. Mitos vs Realidad -->
+    <section id="mitos">
+      <h2>Mitos vs. Realidad</h2>
+
+      <div class="mito-card">
+        <p class="mito-titulo">"El TDAH es simplemente no poder quedarse quieto y no saber concentrarse"</p>
+        <p>
+          Mientras que esto puede ser una parte de la realidad, va mucho más allá. No poder 
+          recordar fechas clave o terminar una actividad si requiere tiempo dificulta el día a día 
+          de las personas con TDAH. No es no querer concentrarse, es la dificultad de su cerebro 
+          para regular cuándo hacerlo. Tienen lo que se denomina <em>hiperfoco</em> (o <em>hyperfocus</em>): 
+          momentos en los que su cerebro se concentra intensamente en cosas aparentemente no 
+          importantes, como un hobby, mientras le resulta mucho más difícil concentrarse en una 
+          clase, un examen o una tarea prioritaria.
+        </p>
+      </div>
+
+      <div class="mito-card">
+        <p class="mito-titulo">"El autismo es quedarse apartado y no saber socializar"</p>
+        <p>
+          Hay muchas formas de vivir el autismo. Para algunas personas implica una gran sensibilidad 
+          a ruidos fuertes o luces brillantes. Otras, en el caso del autismo no verbal, no tienen 
+          la capacidad de hablar, lo que cambia por completo la forma de comunicarse. Por eso, el 
+          término se entiende hoy como un espectro: los espectros del autismo.
+        </p>
+      </div>
+
+      <div class="mito-card">
+        <p class="mito-titulo">"El TOC son cosas como necesitar que los cuadros estén rectos o asegurarse de que las puertas están cerradas"</p>
+        <p>
+          El TOC (trastorno obsesivo-compulsivo) se utiliza coloquialmente para ese tipo de ejemplos. 
+          Pero también puede mostrarse en la necesidad de mantener una rutina específica, la dificultad 
+          para cambiar de planes o no poder continuar una tarea sin seguir un orden estricto de pasos.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. La rueda de color -->
+    <section id="rueda">
+      <h2>Cómo entender las neurodivergencias</h2>
+      <p>
+        Como alguien neurodivergente, suelo explicar muy a menudo qué significa serlo y los retos 
+        que trae en el día a día. Es algo muy personal y distinto para cada persona, pero suelo 
+        explicarlo con la misma analogía:
+      </p>
+      <p>
+        Las neurodivergencias se suelen imaginar como cajas de distinto color: caes en una (por 
+        ejemplo, el TDAH) y solo tienes características de esa caja. Yo lo plantearía mejor como 
+        una <strong>rueda de color</strong>. Todos los colores que existen están ahí. Ahora, en vez 
+        de colores, piensa en neurodivergencias. Tú ves que la rueda cambia del rojo al amarillo, del 
+        autismo al TDAH, pero no podrías trazar una línea exacta donde se separan. Tener un diagnóstico 
+        de una neurodivergencia no significa que solo tengas características de ella; en muchos casos 
+        se comparten rasgos de varias.
+      </p>
+
+      <div class="rueda-contenedor">
+        <div class="rueda-color" role="img" aria-label="Rueda de color con degradado continuo representando el solapamiento de las neurodivergencias"></div>
+        <p class="rueda-pie">Transición continua sin líneas rígidas entre características.</p>
+      </div>
+    </section>
+
+    <!-- 4. La socialización -->
+    <section id="socializacion">
+      <h2>La socialización</h2>
+      <p>
+        Cada neurodivergencia influye de forma distinta en cada persona y, aun así, la forma de actuar 
+        dentro de una misma neurodivergencia también es diferente. Mientras que algunos lo que más 
+        detestan son los grupos grandes con mucho jaleo, a otros les incomodan más los silencios largos. 
+        Desde mi punto de vista, los que menos me gustan son los silencios en los que parece que nunca 
+        va a haber un tema capaz de rellenarlos.
+      </p>
+      <p>
+        También cabe recalcar que es importante no utilizar estas neurodivergencias como insulto. 
+        Decir que alguien «es autista» cuando está un poco apartado, o que alguien «es bipolar» si 
+        cambia de opinión, simplifica y banaliza realidades complejas.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto divulgativo personal sobre neurodivergencia y percepción del mundo.</p>
+  </footer>
+
+</body>
+</html>
+
